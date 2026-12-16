@@ -520,6 +520,85 @@ footer{padding:40px 0 96px;font-size:14px}footer .wrap{gap:22px}.flogo{width:130
 }
 @media(max-width:600px) and (prefers-color-scheme:dark){:root:not([data-theme=light]){--ink:#ece6dc;--mute:#b3a99d}}
 </style>
+
+<style>
+.smt{display:none}
+@media(max-width:600px){
+.lgt{display:none}.smt{display:inline}
+.sec,.gal,.rsv,.mitra{padding:36px 0}.ctaband{padding:30px 0}
+h2{font-size:21px;margin-bottom:8px}.lead{margin-bottom:16px;font-size:14px}
+/* hero */
+.hero{padding:20px 0 28px}.hero .wrap{gap:18px}.hero h1{font-size:27px}.hero p{font-size:14px;margin-bottom:16px}
+.cta{flex-wrap:nowrap}.cta .btn{flex:1;min-width:0;padding:0 10px;font-size:13.5px}
+.stats{margin-top:16px}
+.stack{order:-1;aspect-ratio:auto;height:auto;max-width:none;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.stack figure{position:relative;inset:auto;width:auto;transform:none!important;animation:none;aspect-ratio:1/1;box-shadow:0 8px 20px #0008}
+.stamp{left:50%;top:50%;margin:-36px 0 0 -36px}.vap{left:8%;top:-18%;width:30%}
+.hero .badge{margin-bottom:10px}
+/* menu */
+.menu .ph{display:none}
+.mlist{grid-template-columns:1fr 1fr;gap:8px}
+.mi{grid-template-columns:1fr;border:1px solid var(--line);border-radius:14px;padding:12px 10px;background:var(--card);gap:6px}
+.mi:first-child{grid-column:1/-1}
+.mi h3{font-size:14.5px;flex-direction:column;gap:4px}.mi .n{width:30px;height:30px;font-size:13px}
+.mi p{font-size:12.5px;line-height:1.5;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.note{font-size:12.5px;margin-top:12px}
+/* galeri */
+.track figure{flex-basis:44vw}.gctl{display:none}.gal .lead{margin-bottom:12px}
+/* layanan */
+.svc{grid-template-columns:1fr 1fr;gap:8px}
+.sv .im{aspect-ratio:4/3}.sv .tx{padding:10px}.sv h3{font-size:14px;margin-bottom:4px}
+.sv p{font-size:12px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.sv.plain h3{font-size:15px}
+/* rombongan */
+.romb .ph{display:none}.romb .wrap{padding:34px 16px}
+.chk{grid-template-columns:1fr 1fr;gap:6px;margin-bottom:16px}.chk li{font-size:12.5px;padding:8px;gap:6px;justify-content:flex-start;text-align:left}
+.romb .btn{width:100%}
+/* cabang: daftar ringkas */
+.brs{gap:8px}
+.br{display:grid;grid-template-columns:1fr;padding:12px 14px;gap:4px;text-align:left;align-items:start}
+.br h3{justify-content:flex-start;font-size:15px}.br p{font-size:12.5px;line-height:1.45}
+.br .tel{font-size:12.5px;color:var(--mute);font-weight:700}
+.br .row{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:6px}
+.br .btn{min-height:36px;padding:0 6px;font-size:12.5px;border-width:1.5px}
+
+.brs{grid-template-columns:1fr 1fr}
+.br{padding:10px;border-radius:14px}
+.br h3{font-size:13.5px;gap:6px}.br h3::before{width:9px;height:9px;box-shadow:0 0 0 3px #d7141a33}
+.br p{font-size:11.5px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.br .tel{font-size:11.5px}
+.br .row{grid-template-columns:1fr 1fr;gap:5px}
+.br .row .btn:first-child{grid-column:1/-1}
+.br .btn{min-height:32px;font-size:11.5px;padding:0 4px}
+.rsv .lead{display:none}
+.tl{border-left:0;padding-left:0}
+/* reservasi */
+.rsv .wrap{gap:16px}.rsteps{display:none}.rinfo{padding:12px;text-align:left}.rinfo b{font-size:16px;margin-bottom:2px}.rinfo p{font-size:12.5px;margin-bottom:2px}
+form.rf{grid-template-columns:1fr 1fr;gap:10px;padding:14px}
+.f.w,#rf .f:has(#rnama),#rf .f:has(#rhp){grid-column:1/-1}
+.types{grid-template-columns:repeat(3,minmax(0,1fr))}.types label{min-height:40px;font-size:11.5px;padding:4px;line-height:1.25}
+.f input,.f select{min-height:42px;font-size:15px}.f textarea{min-height:64px;font-size:15px}
+/* video & testimoni geser ke samping */
+.vids,.tst{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;padding-bottom:6px;scrollbar-width:none;margin:0 -16px;padding-left:16px;padding-right:16px}
+.vids::-webkit-scrollbar,.tst::-webkit-scrollbar{display:none}
+.vid{flex:0 0 38vw;scroll-snap-align:start}
+.tq{flex:0 0 78vw;scroll-snap-align:start;text-align:left;align-items:stretch}.tq .src{justify-content:flex-start}.tq p{font-size:13px}
+.fbstat{margin-top:12px;padding:14px;gap:8px 16px}.fbstat b{font-size:20px}.fbstat span{font-size:11px}
+/* cerita */
+.story .ph{display:none}.story p{font-size:14px}
+.tl{grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}.tl div{background:var(--alt);border-radius:12px;padding:10px;font-size:12.5px;text-align:left}.tl b{font-size:15px}
+/* mitra */
+.mitra .wrap{gap:16px}.mitra p{font-size:13.5px;margin-bottom:14px}.mgrid{grid-template-columns:1fr 1fr;gap:6px}.mgrid div{padding:10px;font-size:12.5px;text-align:left}.mgrid small{font-size:11px}
+/* faq & footer */
+summary{font-size:13.5px;padding:10px 0;min-height:40px}details p{font-size:13px;margin-bottom:12px}
+.ctaband h2{font-size:19px}.ctaband p{font-size:13.5px;margin-bottom:16px}
+footer{padding:28px 0 84px}footer .wrap{grid-template-columns:1fr 1fr;gap:16px;text-align:left;justify-items:start}
+footer .wrap>div:first-child{grid-column:1/-1;text-align:center;justify-self:stretch}
+footer .wrap>div:nth-child(3){display:none}footer .wrap>div:nth-child(4){grid-column:2}
+footer h3{font-size:15px}footer p{font-size:12.5px}.soc{align-items:flex-start}.soc a{min-height:34px;padding:0 10px;font-size:11.5px}
+.copy{text-align:center;justify-self:stretch}
+}
+</style>
 <script>
 {
 
@@ -567,7 +646,7 @@ const br=[
  ['Kota Batu','Kota Batu, Jawa Timur.','081330472368','Depot Titin Kota Batu']
 ];
 const fmt=n=>n.replace(/(\d{4})(\d{4})(\d+)/,'$1-$2-$3');
-document.getElementById('brs').innerHTML=br.map((b,i)=>`<div class="br rev"><h3>${b[0]}</h3><p>${b[1]}</p><span class="tel">WA ${fmt(b[2])}</span><div class="row"><a class="btn wa" target="_blank" rel="noopener" href="https://wa.me/62${b[2].slice(1)}?text=${encodeURIComponent('Halo Depot Titin '+b[0]+', saya mau tanya/pesan')}">Chat WA</a><a class="btn y" href="#reservasi" data-cab="${i}">Reservasi</a><a class="btn ol" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(b[3])}">Petunjuk arah</a></div></div>`).join('');
+document.getElementById('brs').innerHTML=br.map((b,i)=>`<div class="br rev"><h3>${b[0]}</h3><p>${b[1]}</p><span class="tel">WA ${fmt(b[2])}</span><div class="row"><a class="btn wa" target="_blank" rel="noopener" href="https://wa.me/62${b[2].slice(1)}?text=${encodeURIComponent('Halo Depot Titin '+b[0]+', saya mau tanya/pesan')}">Chat WA</a><a class="btn y" href="#reservasi" data-cab="${i}">Reservasi</a><a class="btn ol" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(b[3])}"><span class="lgt">Petunjuk arah</span><span class="smt">Rute</span></a></div></div>`).join('');
 const vids=[[I.nk,'Info pesanan nasi kotak','reel/DgIGSNqOv9m/'],[I.pras,'Suasana prasmanan','reel/DguLm2auGqz/'],[I.cat,'Tins Catering','reel/DdLhJXZOFMs/'],[I.anniv,'Ulang tahun ke-20','reel/DO1B6LWk2Vv/']];
 document.getElementById('vids').innerHTML=vids.map(v=>`<a class="vid rev" href="https://www.instagram.com/depottitin_official/${v[2]}" target="_blank" rel="noopener"><img src="${v[0]}" alt="" width="439" height="585"><span class="pl"></span><b>${v[1]}</b></a>`).join('');
 
